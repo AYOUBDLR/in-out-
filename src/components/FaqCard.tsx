@@ -18,13 +18,13 @@ const FAQ_ITEMS: FaqItem[] = [
     id: 'quantity',
     question: 'How many offers do I need to complete?',
     answer:
-      'You will need to complete between 3 and 5 sponsored partner offers to qualify for a gift card.',
+      'You will need to complete between 3 and 5 sponsored partner offers to qualify for a reward.',
   },
   {
     id: 'delivery',
     question: 'When will I receive my reward?',
     answer:
-      'Once all required offers are verified as complete, your gift card will be delivered to you via email.',
+      'Once all required offers are verified as complete, your reward will be delivered to you via email.',
   },
 ];
 

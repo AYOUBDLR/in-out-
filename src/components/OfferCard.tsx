@@ -20,7 +20,7 @@ export function OfferCard() {
 
   return (
     <section
-      aria-label="Holiday gift card offer"
+      aria-label="Holiday reward offer"
       className="relative w-full overflow-hidden rounded-3xl bg-white p-6 sm:p-8 shadow-[0_20px_50px_-18px_rgba(125,15,23,0.16)] ring-1 ring-stone-200/90"
     >
       {/* Festive Holiday Top Accent Strip */}
@@ -68,7 +68,7 @@ export function OfferCard() {
       {/* Reward Amount & Holiday Target */}
       <div className="text-center">
         <p className="text-xs font-semibold tracking-wide text-emerald-700">
-          Holiday Reward <span aria-hidden="true">·</span> Limited Seasonal Offer
+          Holiday Reward
         </p>
         <p className="mt-1 animate-breathe font-[family-name:var(--font-display)] text-6xl font-extrabold tracking-tight text-brand-500 tabular-nums">
           {OFFER_CONFIG.rewardAmount}
