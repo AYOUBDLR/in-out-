@@ -1,0 +1,6 @@
+{
+  "name": "In-N-Out Burger $250 Gift Card Offer",
+  "description": "Claim your $250 gift card offer towards In-N-Out Burger by completing a few quick steps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
