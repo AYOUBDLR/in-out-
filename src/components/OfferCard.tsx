@@ -2,10 +2,10 @@ import { useState } from 'react';
 import { ArrowRight, Gift, Snowflake } from 'lucide-react';
 
 export const OFFER_CONFIG = {
-  logoImage: '/innout-logo.svg',
-  rewardAmount: '$250',
-  towardsText: 'Holiday Reward Towards In-N-Out Burger',
-  claimUrl: 'https://giftclick.org/?offer_id=6220&aff_id=144361',
+  logoImage: '/tsc-logo.svg',
+  rewardAmount: '$750',
+  towardsText: 'Holiday Reward Towards Tractor Supply Co',
+  claimUrl: 'https://linkthem.net/?offer_id=5488&aff_id=144361',
 } as const;
 
 const OFFER_STEPS = [
@@ -47,7 +47,7 @@ export function OfferCard() {
             alt={OFFER_CONFIG.towardsText}
             referrerPolicy="no-referrer"
             onError={() => setImgError(true)}
-            className="h-44 w-full max-w-[300px] object-contain select-none"
+            className="h-44 w-full max-w-[330px] object-contain select-none"
           />
         ) : (
           <div className="flex h-44 w-full max-w-[300px] flex-col items-center justify-center gap-2 rounded-2xl bg-brand-50 px-6 text-center ring-1 ring-brand-200/80">
