@@ -102,7 +102,7 @@ export function OfferCard() {
           rel="noopener noreferrer"
           className="group flex h-14 w-full items-center justify-center gap-2 rounded-xl bg-brand-500 px-6 text-base font-semibold text-white shadow-md shadow-brand-500/25 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-brand-600 hover:shadow-lg hover:shadow-brand-500/35 active:translate-y-0 active:bg-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
         >
-          <span className="whitespace-nowrap">Claim Holiday Reward</span>
+          <span className="whitespace-nowrap">Claim</span>
           <ArrowRight
             className="h-5 w-5 shrink-0 transition-transform duration-200 ease-out group-hover:translate-x-1"
             aria-hidden="true"
