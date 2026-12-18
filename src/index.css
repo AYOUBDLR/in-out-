@@ -4,15 +4,16 @@
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --color-brand-50: #FFF0F2;
-  --color-brand-100: #FFD9DF;
-  --color-brand-200: #FFB3BF;
-  --color-brand-500: #E31937;
-  --color-brand-600: #C4122D;
-  --color-brand-700: #9E0D23;
-  --color-brand-800: #7D0A1B;
-  --color-gold-400: #FACC15;
-  --color-gold-500: #EAB308;
+  --font-slab: "Roboto Slab", Georgia, serif;
+  --color-brand-50: #FDF2F4;
+  --color-brand-100: #FCE1E6;
+  --color-brand-200: #F8BCC6;
+  --color-brand-500: #C8102E;
+  --color-brand-600: #AE0D27;
+  --color-brand-700: #8E0A20;
+  --color-brand-800: #730819;
+  --color-denim-600: #1E3A5F;
+  --color-denim-700: #152B44;
   --animate-breathe: breathe 3s ease-in-out infinite;
 }
 

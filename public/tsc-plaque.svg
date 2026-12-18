@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 216" fill="none">
+  <defs>
+    <!-- Crimson barn-wood voucher gradient -->
+    <linearGradient id="barnRed" x1="20" y1="20" x2="320" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D9192D" />
+      <stop offset="48%" stop-color="#C41024" />
+      <stop offset="100%" stop-color="#9B0B1A" />
+    </linearGradient>
+
+    <!-- Soft drop shadow for voucher -->
+    <filter id="voucherShadow" x="-8%" y="-10%" width="116%" height="126%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1E1B18" flood-opacity="0.24" />
+    </filter>
+
+    <!-- Denim ribbon gradients -->
+    <linearGradient id="denimBand" x1="0" y1="68" x2="0" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27476E" />
+      <stop offset="50%" stop-color="#1D3858" />
+      <stop offset="100%" stop-color="#142942" />
+    </linearGradient>
+    <linearGradient id="denimLoopLeft" x1="88" y1="42" x2="162" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B6494" />
+      <stop offset="55%" stop-color="#244368" />
+      <stop offset="100%" stop-color="#152B44" />
+    </linearGradient>
+    <linearGradient id="denimLoopRight" x1="252" y1="42" x2="178" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B6494" />
+      <stop offset="55%" stop-color="#244368" />
+      <stop offset="100%" stop-color="#152B44" />
+    </linearGradient>
+    <linearGradient id="denimKnot" x1="154" y1="64" x2="186" y2="104" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4873A6" />
+      <stop offset="100%" stop-color="#1B3452" />
+    </linearGradient>
+    <linearGradient id="denimTail" x1="170" y1="90" x2="170" y2="182" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B4E78" />
+      <stop offset="100%" stop-color="#152840" />
+    </linearGradient>
+
+    <!-- Brushed silver bezel for TSC shield -->
+    <linearGradient id="silverRim" x1="130" y1="100" x2="210" y2="182" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9" />
+      <stop offset="45%" stop-color="#CBD5E1" />
+      <stop offset="75%" stop-color="#E2E8F0" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+
+    <filter id="ribbonShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.34" />
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="26" y="22" width="288" height="172" rx="16" />
+    </clipPath>
+  </defs>
+
+  <!-- Slightly tilted rustic red voucher -->
+  <g transform="rotate(-4 170 108)">
+    <!-- Voucher Body -->
+    <g filter="url(#voucherShadow)">
+      <rect x="26" y="22" width="288" height="172" rx="16" fill="url(#barnRed)" />
+    </g>
+
+    <!-- Subtle Rustic Woodgrain Planks & Lines -->
+    <g clip-path="url(#cardClip)">
+      <!-- Plank seams -->
+      <line x1="26" y1="62" x2="314" y2="62" stroke="#6E0612" stroke-opacity="0.35" stroke-width="1.5" />
+      <line x1="26" y1="118" x2="314" y2="118" stroke="#6E0612" stroke-opacity="0.3" stroke-width="1.5" />
+      <line x1="26" y1="164" x2="314" y2="164" stroke="#6E0612" stroke-opacity="0.32" stroke-width="1.5" />
+
+      <!-- Soft woodgrain highlights & shadows -->
+      <path d="M26 38 C90 34, 175 44, 314 36" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="2" />
+      <path d="M26 50 C110 54, 210 46, 314 52" stroke="#5A0510" stroke-opacity="0.22" stroke-width="1.4" />
+      <path d="M26 132 C100 128, 220 138, 314 130" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.8" />
+      <path d="M26 146 C125 151, 200 142, 314 148" stroke="#5A0510" stroke-opacity="0.2" stroke-width="1.4" />
+      <path d="M26 178 C95 174, 210 184, 314 176" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5" />
+
+      <!-- Diagonal subtle sheen across voucher -->
+      <polygon points="18,22 145,22 72,194 18,194" fill="#FFFFFF" fill-opacity="0.05" />
+
+      <!-- Horizontal Denim Ribbon Band -->
+      <rect x="26" y="68" width="288" height="36" fill="url(#denimBand)" />
+      <!-- Subtle denim weave texture lines -->
+      <line x1="26" y1="76" x2="314" y2="76" stroke="#93C5FD" stroke-opacity="0.14" stroke-width="1" />
+      <line x1="26" y1="86" x2="314" y2="86" stroke="#0F172A" stroke-opacity="0.2" stroke-width="1" />
+      <line x1="26" y1="96" x2="314" y2="96" stroke="#93C5FD" stroke-opacity="0.14" stroke-width="1" />
+      <!-- Signature contrast denim stitching -->
+      <line x1="26" y1="72" x2="314" y2="72" stroke="#E2E8F0" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="4 3.5" />
+      <line x1="26" y1="100" x2="314" y2="100" stroke="#E2E8F0" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="4 3.5" />
+    </g>
+
+    <!-- Crisp subtle inner border -->
+    <rect x="27" y="23" width="286" height="170" rx="15" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+
+    <!-- Classic Tractor Supply Red Pennant Shield with Silver Bevel -->
+    <g transform="translate(131, 96)" filter="url(#ribbonShadow)">
+      <!-- Silver outer pennant bevel -->
+      <path d="M2 2 H76 L69 57 L39 74 L9 57 Z" fill="url(#silverRim)" />
+      <!-- Dark hairline -->
+      <path d="M6 6 H72 L66 54 L39 69 L12 54 Z" fill="#FFFFFF" />
+      <!-- Tractor Supply Red shield fill -->
+      <path d="M8.5 8.5 H69.5 L63.8 52 L39 66 L14.2 52 Z" fill="#C8102E" />
+      <!-- Condensed white TSC emblem -->
+      <text
+        x="39"
+        y="46"
+        text-anchor="middle"
+        font-family="'Impact', 'Arial Narrow', 'Arial Black', sans-serif"
+        font-size="31"
+        font-weight="900"
+        letter-spacing="1.2"
+        fill="#FFFFFF"
+      >
+        TSC
+      </text>
+    </g>
+
+    <!-- Tied Denim Bow with Stitching -->
+    <g filter="url(#ribbonShadow)">
+      <!-- Left ribbon tail -->
+      <path
+        d="M158 92 L92 162 L114 168 L128 152 L166 102 Z"
+        fill="url(#denimTail)"
+      />
+      <path
+        d="M156 96 L100 157"
+        stroke="#E2E8F0"
+        stroke-opacity="0.5"
+        stroke-width="1.1"
+        stroke-dasharray="3.5 3"
+      />
+      <!-- Right ribbon tail -->
+      <path
+        d="M182 92 L248 162 L226 168 L212 152 L174 102 Z"
+        fill="url(#denimTail)"
+      />
+      <path
+        d="M184 96 L240 157"
+        stroke="#E2E8F0"
+        stroke-opacity="0.5"
+        stroke-width="1.1"
+        stroke-dasharray="3.5 3"
+      />
+
+      <!-- Left bow loop -->
+      <path
+        d="M164 80 C134 40, 80 34, 80 70 C80 100, 128 106, 164 90 Z"
+        fill="url(#denimLoopLeft)"
+      />
+      <path
+        d="M158 83 C133 50, 90 46, 90 70 C90 92, 129 97, 158 86"
+        stroke="#E2E8F0"
+        stroke-opacity="0.48"
+        stroke-width="1.1"
+        stroke-dasharray="3.5 3"
+        fill="none"
+      />
+      <!-- Inner fold shadow left -->
+      <path
+        d="M158 84 C136 74, 118 76, 108 82"
+        stroke="#0F172A"
+        stroke-opacity="0.35"
+        stroke-width="3"
+        stroke-linecap="round"
+        fill="none"
+      />
+
+      <!-- Right bow loop -->
+      <path
+        d="M176 80 C206 40, 260 34, 260 70 C260 100, 212 106, 176 90 Z"
+        fill="url(#denimLoopRight)"
+      />
+      <path
+        d="M182 83 C207 50, 250 46, 250 70 C250 92, 211 97, 182 86"
+        stroke="#E2E8F0"
+        stroke-opacity="0.48"
+        stroke-width="1.1"
+        stroke-dasharray="3.5 3"
+        fill="none"
+      />
+      <!-- Inner fold shadow right -->
+      <path
+        d="M182 84 C204 74, 222 76, 232 82"
+        stroke="#0F172A"
+        stroke-opacity="0.35"
+        stroke-width="3"
+        stroke-linecap="round"
+        fill="none"
+      />
+
+      <!-- Center bow knot -->
+      <rect x="155" y="65" width="30" height="36" rx="9" fill="url(#denimKnot)" transform="rotate(-3 170 83)" />
+      <rect x="159" y="69" width="22" height="28" rx="6" stroke="#E2E8F0" stroke-opacity="0.45" stroke-width="1.1" stroke-dasharray="3 3" transform="rotate(-3 170 83)" />
+    </g>
+  </g>
+</svg>

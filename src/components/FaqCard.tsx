@@ -38,16 +38,16 @@ export function FaqCard() {
   return (
     <section
       aria-labelledby="faq-heading"
-      className="w-full rounded-3xl bg-white p-6 sm:p-8 shadow-[0_20px_50px_-18px_rgba(125,15,23,0.12)] ring-1 ring-stone-200/90"
+      className="w-full rounded-3xl bg-white p-6 sm:p-8 shadow-[0_18px_44px_-16px_rgba(15,23,42,0.1)] ring-1 ring-slate-200/90"
     >
       <h2
         id="faq-heading"
-        className="font-[family-name:var(--font-display)] text-lg font-bold tracking-tight text-stone-900"
+        className="font-[family-name:var(--font-display)] text-lg font-bold tracking-tight text-neutral-950"
       >
         Common Questions
       </h2>
 
-      <div className="mt-4 divide-y divide-stone-200/80">
+      <div className="mt-4 divide-y divide-slate-200/80">
         {FAQ_ITEMS.map((item, index) => {
           const isOpen = openIndex === index;
           const panelId = `faq-panel-${item.id}`;
@@ -61,12 +61,12 @@ export function FaqCard() {
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => toggleItem(index)}
-                className="flex min-h-[48px] w-full items-center justify-between gap-4 rounded-xl py-2.5 text-left text-sm sm:text-[15px] font-medium text-stone-900 transition-colors duration-150 hover:text-brand-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
+                className="flex min-h-[48px] w-full items-center justify-between gap-4 rounded-xl py-2.5 text-left text-sm sm:text-[15px] font-medium text-neutral-900 transition-colors duration-150 hover:text-brand-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2"
               >
                 <span>{item.question}</span>
                 <ChevronDown
                   aria-hidden="true"
-                  className={`h-4 w-4 shrink-0 text-stone-500 transition-transform duration-200 ease-out ${
+                  className={`h-4 w-4 shrink-0 text-slate-500 transition-transform duration-200 ease-out ${
                     isOpen ? 'rotate-180 text-brand-500' : ''
                   }`}
                 />
@@ -81,7 +81,7 @@ export function FaqCard() {
                 }`}
               >
                 <div className="overflow-hidden">
-                  <p className="pb-3.5 pr-6 text-sm leading-relaxed text-stone-600">
+                  <p className="pb-3.5 pr-6 text-sm leading-relaxed text-slate-600">
                     {item.answer}
                   </p>
                 </div>
